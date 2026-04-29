@@ -1,0 +1,6 @@
+services:
+  websitepilot:
+    build: .
+    volumes:
+      - ./outputs:/app/outputs
+    command: ["websitepilot", "demo", "--output", "outputs/demo"]
